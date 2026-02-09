@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+This a workshop test design to explore the workflow of commiting a design to tinytapeout.
 
 ## How to test
 
-Explain how to use your project
+This is not to be tested.
 
 ## External hardware
 
